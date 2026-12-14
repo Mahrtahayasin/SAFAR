@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Safar Pakistan | Tourism</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation bar -->
+  <header class="navbar">
+    <div class="wrap">
+      <a class="logo" href="#home">Safar Pakistan</a>
+      <nav>
+        <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Tour Packages</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero banner -->
+  <section id="home" class="hero">
+    <div class="photo" data-file="images/hero.jpg">
+      <img src="images/hero.jpg" alt="Mountain landscape in northern Pakistan">
+    </div>
+    <div class="hero-text">
+      <div class="wrap">
+        <h1>See the mountains and valleys of Pakistan</h1>
+        <p>Plan a trip to the lakes, forests and hill towns of the north.</p>
+        <a class="button" href="#destinations">Explore Destinations</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Popular destinations -->
+    <section id="destinations" class="section wrap">
+      <h2>Popular Destinations</h2>
+
+      <!-- Hunza -->
+      <article class="destination">
+        <div class="photo" data-file="images/hunza.jpg">
+          <img src="images/hunza.jpg" alt="Hunza Valley">
+        </div>
+        <div>
+          <h3>Hunza</h3>
+          <p>A mountain valley in Gilgit-Baltistan with views of Rakaposhi and terraced orchards.</p>
+          <p class="more" id="hunza-info" hidden>Visit Baltit and Altit forts in Karimabad and the turquoise Attabad Lake. Come in spring for apricot blossom or in autumn for golden leaves.</p>
+          <button type="button" class="read-more" aria-expanded="false" aria-controls="hunza-info">Read More</button>
+        </div>
+      </article>
+
+      <!-- Swat -->
+      <article class="destination">
+        <div class="photo" data-file="images/swat.jpg">
+          <img src="images/swat.jpg" alt="Swat Valley">
+        </div>
+        <div>
+          <h3>Swat</h3>
+          <p>A green river valley in Khyber Pakhtunkhwa known for forests and Buddhist heritage.</p>
+          <p class="more" id="swat-info" hidden>See the Swat Museum in Saidu Sharif, the Butkara ruins, and the riverside towns of Bahrain and Kalam. April to October suits most visitors.</p>
+          <button type="button" class="read-more" aria-expanded="false" aria-controls="swat-info">Read More</button>
+        </div>
+      </article>
+
+      <!-- Murree -->
+      <article class="destination">
+        <div class="photo" data-file="images/murree.jpg">
+          <img src="images/murree.jpg" alt="Murree hill station">
+        </div>
+        <div>
+          <h3>Murree</h3>
+          <p>A pine-covered hill station about an hour or two by road from Islamabad.</p>
+          <p class="more" id="murree-info" hidden>Walk along Mall Road, ride the chairlift at Patriata, or visit nearby Nathia Gali. Summers are cool; winters bring snow and possible road closures.</p>
+          <button type="button" class="read-more" aria-expanded="false" aria-controls="murree-info">Read More</button>
+        </div>
+      </article>
+
+      <!-- Skardu -->
+      <article class="destination">
+        <div class="photo" data-file="images/skardu.jpg">
+          <img src="images/skardu.jpg" alt="Skardu valley">
+        </div>
+        <div>
+          <h3>Skardu</h3>
+          <p>The main town of Baltistan and a starting point for treks into the Karakoram.</p>
+          <p class="more" id="skardu-info" hidden>Places to see include Shangrila (Lower Kachura Lake), Upper Kachura Lake, Shigar Fort and the Katpana cold desert. The best season is May to October.</p>
+          <button type="button" class="read-more" aria-expanded="false" aria-controls="skardu-info">Read More</button>
+        </div>
+      </article>
+
+      <!-- Naran -->
+      <article class="destination">
+        <div class="photo" data-file="images/naran.jpg">
+          <img src="images/naran.jpg" alt="Naran in the Kaghan Valley">
+        </div>
+        <div>
+          <h3>Naran</h3>
+          <p>A town in the Kaghan Valley beside the Kunhar River.</p>
+          <p class="more" id="naran-info" hidden>Take a jeep to Lake Saif-ul-Malook or drive up to Babusar Pass. The road and most hotels are usually open from about May to October.</p>
+          <button type="button" class="read-more" aria-expanded="false" aria-controls="naran-info">Read More</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Tour packages -->
+    <section id="packages" class="section tinted">
+      <div class="wrap">
+        <h2>Tour Packages</h2>
+        <div class="package-grid">
+        <article class="package">
+          <h3>Hunza Explorer</h3>
+          <dl>
+            <dt>Destination</dt><dd>Hunza</dd>
+            <dt>Duration</dt><dd>6 days / 5 nights</dd>
+          </dl>
+          <p>Road trip from Islamabad with hotel stays, Karimabad forts and Attabad Lake.</p>
+          <p class="price">PKR 55,000 <span>per person</span></p>
+        </article>
+
+        <article class="package">
+          <h3>Swat Getaway</h3>
+          <dl>
+            <dt>Destination</dt><dd>Swat</dd>
+            <dt>Duration</dt><dd>4 days / 3 nights</dd>
+          </dl>
+          <p>Mingora, Bahrain and Kalam with transport and breakfast.</p>
+          <p class="price">PKR 28,000 <span>per person</span></p>
+        </article>
+
+        <article class="package">
+          <h3>Murree Weekend</h3>
+          <dl>
+            <dt>Destination</dt><dd>Murree</dd>
+            <dt>Duration</dt><dd>2 days / 1 night</dd>
+          </dl>
+          <p>Short family break with Mall Road and the Patriata chairlift.</p>
+          <p class="price">PKR 12,000 <span>per person</span></p>
+        </article>
+
+        <article class="package">
+          <h3>Skardu Adventure</h3>
+          <dl>
+            <dt>Destination</dt><dd>Skardu</dd>
+            <dt>Duration</dt><dd>7 days / 6 nights</dd>
+          </dl>
+          <p>Kachura lakes, Shigar Fort and the cold desert.</p>
+          <p class="price">PKR 70,000 <span>per person</span></p>
+        </article>
+
+        <article class="package">
+          <h3>Naran Summer Tour</h3>
+          <dl>
+            <dt>Destination</dt><dd>Naran</dd>
+            <dt>Duration</dt><dd>3 days / 2 nights</dd>
+          </dl>
+          <p>Lake Saif-ul-Malook and Babusar Pass, weather permitting.</p>
+          <p class="price">PKR 22,000 <span>per person</span></p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section wrap">
+      <h2>About</h2>
+      <p>Safar Pakistan is a university web project that introduces five popular destinations in the country’s north and sample tour packages for each. Mountain roads can close because of snow or landslides, so check conditions before you travel.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section wrap">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:info@example.com">info@example.com</a><br>
+         Phone: +92 300 0000000<br>
+         Address: Islamabad, Pakistan</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">
+      <h2>Safar Pakistan</h2>
+      <p>A simple guide to destinations in northern Pakistan.</p>
+      <nav>
+        <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Tour Packages</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p>info@example.com | +92 300 0000000</p>
+      <p>&copy; 2026 Safar Pakistan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
