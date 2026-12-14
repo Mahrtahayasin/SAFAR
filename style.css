@@ -1,7 +1,7 @@
 /* Colours: pine green, apricot, snow white, mist */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: #24302c; background: #C7CBBB; }
+body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: #24302c; background: #fdfdfb; }
 h1, h2, h3, .logo { font-family: Georgia, "Times New Roman", serif; line-height: 1.25; }
 a { color: #1f4d3f; }
 .wrap { width: 90%; max-width: 1040px; margin: 0 auto; }
