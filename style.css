@@ -10,7 +10,22 @@
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: var(--text); background: linear-gradient(180deg, var(--ivory), var(--sage)); }
+body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: var(--text); body {
+    background:
+        linear-gradient(
+            to top,
+            #F8F2ED 0%,
+            rgba(248, 242, 237, 0) 32%
+        ),
+        linear-gradient(
+            90deg,
+            #394D44 0%,
+            #78867D 52%,
+            #B6BAB2 100%
+        );
+
+    background-attachment: fixed;
+}); }
 h1, h2, h3, .logo { font-family: Georgia, "Times New Roman", serif; line-height: 1.25; }
 a { color: var(--forest); }
 .wrap { width: 90%; max-width: 1040px; margin: 0 auto; }
